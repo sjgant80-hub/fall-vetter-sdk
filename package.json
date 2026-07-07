@@ -1,0 +1,25 @@
+{
+  "name": "@ai-native-solutions/fall-vetter-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "◊ fall-vetter · drop-in guild signup gate · R2 ┃ validate · prime 347 · SPINE + F(S⃗) + κ bands + 6 ops",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": ["src/", "dist/", "README.md", "LICENSE"],
+  "keywords": ["sovereign", "estate", "isa", "konomi", "framework"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/fall-vetter-sdk.git"
+  },
+  "homepage": "https://sjgant80-hub.github.io/fall-vetter-sdk/",
+  "publishConfig": {
+    "access": "public"
+  }
+}
